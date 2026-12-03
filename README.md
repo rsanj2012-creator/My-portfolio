@@ -15,7 +15,7 @@ and develop technology that solves real-world problems.
 - Robotics
 - Python
 - C++
-- ESP32
+- Microcontrollers
 - Embedded Systems
 - Artificial Intelligence
   
